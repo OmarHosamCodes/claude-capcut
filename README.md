@@ -9,7 +9,7 @@ This is an unofficial port of CapCut's Codex plugin (version 0.3.3). CapCut and 
 Paste this into Claude Code:
 
 ```text
-Install the CapCut plugin from https://github.com/OmarHosamCodes/claude-capcut. Follow the "Steps for Claude" section in its README.
+Install the CapCut plugin from https://github.com/OmarHosamCodes/claude-capcut
 ```
 
 Claude installs the plugin, then helps you sign in to CapCut. You don't need git.
