@@ -1,0 +1,17 @@
+{
+  "name": "capcut",
+  "owner": {
+    "name": "OmarHosamCodes",
+    "url": "https://github.com/OmarHosamCodes"
+  },
+  "description": "Unofficial Claude Code port of the CapCut Codex plugin.",
+  "plugins": [
+    {
+      "name": "capcut",
+      "source": "./plugins/capcut",
+      "description": "CapCut MCP and skills for Claude Code (from CapCut Codex plugin 0.3.3).",
+      "version": "0.3.3",
+      "category": "creativity"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "capcut",
+  "version": "0.3.3",
+  "description": "CapCut for Claude Code: edit videos, find templates, generate videos and images, and add music, captions and effects. Ported from the CapCut Codex plugin 0.3.3.",
+  "author": { "name": "CapCut", "url": "https://www.capcut.com" },
+  "homepage": "https://www.capcut.com",
+  "icon": "./assets/logo-light.png",
+  "privacyPolicyUrl": "https://www.capcut.com/clause/privacy-policy",
+  "license": "UNLICENSED",
+  "keywords": ["capcut", "mcp", "video-editing", "motion-video", "image-generation", "templates"]
+}
